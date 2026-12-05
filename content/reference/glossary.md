@@ -13,9 +13,19 @@ A network participant that runs Nexus to coordinate task proposals and task data
 
 A compute participant that can declare inference and verification capabilities for supported model profiles. For a particular task, it may be selected as a Worker or Verifier.
 
+## Cryptographic verification
+
+The public name for the research approach called **Sampled Layerwise Proofs (SLP)** in its paper (中文：**密码学验证**). It commits computation materials before selected chunks are checked with cryptographic proofs. The name does not imply that every computation step is proved or that the method is enabled in V1. See the [whitepaper](../whitepaper.md) for the broader design and the [V1 protocol](../protocol/v1/README.md) for applicable rules.
+
 ## Finality
 
 The point after all applicable verification rounds and the challenge window have closed and the task has been settled. A finalized task cannot be challenged again.
+
+## Logprob verification
+
+The public name for the research approach called **Logprob Majority-Consensus Verification (LMCV)** in its paper (中文：**logprob 验证**). Independent verifiers recompute probability-related measurements along the recorded input and output token path. See the [whitepaper](../whitepaper.md) for the method and limitations; current network behavior is governed by the [V1 protocol](../protocol/v1/README.md).
+
+Use the public names in explanatory content. Keep published paper titles, citations, filenames, repository paths and protocol identifiers unchanged. A naming change does not change protocol behavior or deployment status.
 
 ## Model
 
