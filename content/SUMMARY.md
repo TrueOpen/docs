@@ -2,6 +2,7 @@
 
 * [TrueOpen Documentation](README.md)
 * [Whitepaper](whitepaper.md)
+  * [Whitepaper (Chinese)](whitepaper-zh.md)
 * [Overview](overview/README.md)
   * [Architecture](overview/architecture.md)
   * [Participants](overview/participants.md)
