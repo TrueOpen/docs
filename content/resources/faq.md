@@ -15,7 +15,7 @@ In the design, a Gateway streams the result before audit. The provider can recei
 
 ## Does Gateway isolation prove which model ran?
 
-No. The Gateway's trusted execution environment protects relay and temporary credential custody. GPU execution needs separate evidence. Ordinary GPU Nodes and selected Checkers can require plaintext. Private payments address funding links, not identifying information in a prompt.
+No. In the design, the Gateway's trusted execution environment protects relay and temporary credential custody. GPU execution needs separate evidence. Ordinary GPU Nodes and selected Checkers can require plaintext. Private payments address funding links, not identifying information in a prompt.
 
 ## Is TrueOpen a general-purpose EVM chain?
 
