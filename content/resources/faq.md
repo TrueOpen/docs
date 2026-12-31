@@ -5,6 +5,18 @@ description: Frequently asked questions about TrueOpen.
 
 # Frequently asked questions
 
+## Does every answer require three GPU replays?
+
+The [whitepaper](../whitepaper.md) describes sampling after output and evidence commitments. Its three-Checker panel and 5% audit probability are examples. The proposed methods are Logprob verification, Cryptographic verification, asynchronous sampled recomputation and hardware TEE attestation. Check the [V1 rules](../protocol/v1/README.md) for the separate V1 execution path.
+
+## Can I read a result before its audit?
+
+In the design, a Gateway streams the result before audit. The provider can receive payment on delivery while collateral remains locked through the period audit. A provider that disconnects after delivery still has to meet any proof deadline.
+
+## Does Gateway isolation prove which model ran?
+
+No. The Gateway's trusted execution environment protects relay and temporary credential custody. GPU execution needs separate evidence. Ordinary GPU Nodes and selected Checkers can require plaintext. Private payments address funding links, not identifying information in a prompt.
+
 ## Is TrueOpen a general-purpose EVM chain?
 
 No. TrueOpen V1 is a purpose-built Cosmos SDK application chain for AI inference tasks.

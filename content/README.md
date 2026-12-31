@@ -11,7 +11,7 @@ TrueOpen is a purpose-built network for AI inference tasks. It coordinates task 
 
 ### Understand TrueOpen
 
-Read the [Whitepaper](whitepaper.md) for the broader network design, including capabilities beyond V1. For current rules, use the [V1 protocol](protocol/v1/README.md).
+Read the [whitepaper](whitepaper.md) or [中文白皮书](whitepaper-zh.md) for the design of weighted random dispatch, streaming, four verification methods, temporary credential custody and settlement. For current rules, use the [V1 protocol](protocol/v1/README.md).
 
 Start with the [Overview](overview/README.md), then explore the [system architecture](overview/architecture.md) and [participants](overview/participants.md).
 

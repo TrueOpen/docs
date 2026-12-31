@@ -9,6 +9,14 @@ description: Core TrueOpen terms and their meanings.
 
 A network participant that runs Nexus to coordinate task proposals and task data delivery. A Builder is neither the inference executor nor the final protocol judge.
 
+## Checker
+
+In the [whitepaper](../whitepaper.md), an independent participant selected to check an audited order. A Checker cannot check its own execution. A consensus Validator maintains chain state and has a different role.
+
+## Gateway
+
+In the [whitepaper](../whitepaper.md), the ingress role that coordinates weighted random dispatch, relays output and holds encrypted credentials through the settlement period. See the [V1 protocol](../protocol/v1/README.md) for the distinct V1 roles.
+
 ## Cortex Node
 
 A compute participant that can declare inference and verification capabilities for supported model profiles. For a particular task, it may be selected as a Worker or Verifier.
